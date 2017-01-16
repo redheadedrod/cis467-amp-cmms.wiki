@@ -8,4 +8,6 @@ December 2016 - Spent 16 hours on Udemy course teaching ASP.NET MVC framework us
 
 ![](https://github.com/redheadedrod/cis467-amp-cmms/blob/master/Project%20Documentation/Screenshots/RFULK%20bootcamp%20screenshot.PNG)
 
+1/16/2017 11:30am - 2pm : worked on project documentation and added folders for each module into controller, module and views to keep things clean.
+
 
