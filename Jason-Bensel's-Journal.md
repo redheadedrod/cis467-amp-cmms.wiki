@@ -6,6 +6,7 @@
 ###Tuesday 1/10/17 (2 hours)
 * Udemy course for .NET MVC
 
-###Tuesday 1/17/17 (2 hours)
+###Tuesday 1/17/17 (4 hours)
 * Normalized data from UML Diagram
 * Created zenhub stories for Models
+* Began creating new UML(editable) diagram in MVC project
