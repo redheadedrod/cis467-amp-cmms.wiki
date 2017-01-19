@@ -3,7 +3,7 @@ Each team member brings a unique set of skills and experiences to the table for 
 
 **Brett Greenman** - Experienced with creating user interfaces in mobile applications that adapt to their running environment. 
 
-**Rodney Fulk** - Subject matter expert, understands how the system is intended to operate. 
+**Rodney Fulk** - Subject matter expert, understands how the system is intended to operate. Experienced with building database driven php web applications, .NET, MVC and Github.
 
 **Jason Bensel** - Experienced with web applications and the technology in use (.NET MVC, Entity Framework). Also experienced with the Agile/Scrum development process.
 
@@ -27,7 +27,7 @@ The project is broken down into three main areas: Admin, Stockroom, and Maintena
 
 **Maintenance** -  Provides the user with an intuitive work order form. This will allow the users to quickly generate work orders for “corrective” and “other” maintenance. Generation of work order will automatically send a parts requests to the stockroom. This will also handle automatic work order generation for preventative maintenance such as tracking the system map for required maintenance times. 
  
-This will be a web application built with .NET’s MVC and Entity frameworks. 
+This will be a web application built with .NET’s MVC and Entity frameworks using code first database creation. 
 
 #Ethical Considerations
 This section describes specifically how 8 sections of the Software Engineering Code of Ethics will be applied in this project.
