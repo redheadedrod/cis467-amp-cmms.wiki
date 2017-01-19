@@ -10,3 +10,6 @@
 * Normalized data from UML Diagram
 * Created zenhub stories for Models
 * Began creating new UML(editable) diagram in MVC project
+
+###Wednesday 1/19/17 (1 hour)
+* Contributed to prospectus document
