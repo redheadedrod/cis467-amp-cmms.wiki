@@ -23,7 +23,7 @@ The project is broken down into three main areas: Admin, Stockroom, and Maintena
 
 **Admin** - Provides management the ability to create, read, update, and delete(CRUD) employees. This will also give users access to CRUD a system map that displays all of the assets related to a specific location. Including setting and displaying required maintenance times. Will also provide management the ability to easily approve and review work orders.   
 
-**Stockroom** -  Provides seamless tracking of parts(assets) and will provide user with an accurate display of current inventory, including real time updates and part reservations when work orders are generated. Will also provide the user with a list of recommended item orders when inventory reaches a certain threshold. This also requires that the user is provided a list of manufacturers for each specific item.  
+**Stockroom** -  Provides seamless tracking of parts(assets) and will provide user with an accurate display of current inventory, including real time updates and part reservations when work orders are generated. Will also provide the user with a list of recommended item orders when inventory reaches a certain threshold. This also requires that the user is provided a list of manufacturers and associated cost for each specific item.  
 
 **Maintenance** -  Provides the user with an intuitive work order form. This will allow the users to quickly generate work orders for “corrective” and “other” maintenance. Generation of work order will automatically send a parts requests to the stockroom. This will also handle automatic work order generation for preventative maintenance such as tracking the system map for required maintenance times. 
  
