@@ -13,3 +13,7 @@
 
 ###Wednesday 1/19/17 (1 hour)
 * Contributed to prospectus document
+
+###Tuesday 1/24/17 (3 hours)
+* Collaborated with group and constructed a rough UML diagram
+* Added new folder structure for MVC areas
