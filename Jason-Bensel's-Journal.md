@@ -16,5 +16,5 @@
 
 ###Tuesday 1/24/17 (3 hours)
 * Collaborated with group and re-constructed a rough UML diagram
-* Added new folder structure for MVC areas to accommodate new UML diagram
+* Added new folder structure for MVC areas to accommodate new project structure
 * Removed editable UML diagram from MVC project files - (Too much upkeep)
