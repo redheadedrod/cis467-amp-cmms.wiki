@@ -18,3 +18,8 @@
 * Collaborated with group and re-constructed a rough UML diagram
 * Added new folder structure for MVC areas to accommodate new project structure
 * Removed editable UML diagram from MVC project files - (Too much upkeep)
+
+###Monday 1/30/17 (1 hour)
+* Edited ZenHub stories
+* Added sprints (1, 2, 3)
+
