@@ -33,14 +33,22 @@ Each team member is expected to work with the full stack of technologies being u
 
 Each developer has also been assigned to a role in the team. Work roles and developer assignments are as follows:
 
-Rodney Fulk: 
+* Rodney Fulk: 
+
 Work role: Administration. The administrator role is responsible for verifying work orders inside the system and verifying user permissions to various information available from the database. 
+
 Developer assignment: Project director and client. This project is Rodney’s idea, and so he will communicate his vision for the project to the rest of the team. 
-Jason Bensel:
+
+* Jason Bensel:
+
 Work role: Stockroom. The stockroom role is responsible for taking inventory of materials present in the storage space.
+
 Developer assignment: Technology consultant. Jason has the most experience working with the solution stack being used in this project. As such, his expertise will be leveraged against any roadblocks the team members may run into during development.
-Brett Greenman:
+
+* Brett Greenman:
+
 Work role: Maintenance. Maintenance is responsible for setting up recurring orders.
+
 Developer assignment: Integration and documentation. Brett will be responsible for making sure the integration of each developer’s contributions goes smoothly. He is also responsible for making sure documentation of project progress and functionality is up-to-date. 
 
 ## Work Policies
