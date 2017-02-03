@@ -55,9 +55,12 @@ Developer assignment: Integration and documentation. Brett will be responsible f
 Each team member will be responsible for weekly progress in their work role as well as keeping in contact with the other developers. Team meetings are expected to happen at least twice a week on the GVSU Allendale campus, with additional meetings being scheduled as necessary. Each developer will also be expected to make use of the team’s Slack channel in order to quickly communicate ideas and needs to each other. Outside of team meetings, each developer will be allowed to work on the project when and where they see fit. However, it is expected that integration of code will occur on a weekly basis in order to make sure that the features are working together as planned. 
 
 The structure of contributing to the project’s code repository will be structured in three tiers, as described below: 
-Master branch - This branch will only contain features that are completed and thoroughly tested. The code in this branch will be our deliverable product.
-Primary dev branch - This branch will contain code that is being integrated and tested. Developers will primarily contribute to this branch when they are confident that features they are contributing are complete and ready to be integrated.
-Individual dev branches - Each developer will have their own branch in which they’ll push code at intervals they see fit. Once they are confident that their code is ready, they will merge with the primary dev branch previously described. 
+
+* Master branch - This branch will only contain features that are completed and thoroughly tested. The code in this branch will be our deliverable product.
+
+* Primary dev branch - This branch will contain code that is being integrated and tested. Developers will primarily contribute to this branch when they are confident that features they are contributing are complete and ready to be integrated.
+
+* Individual dev branches - Each developer will have their own branch in which they’ll push code at intervals they see fit. Once they are confident that their code is ready, they will merge with the primary dev branch previously described. 
 
 	
 ## Sprint Planning
