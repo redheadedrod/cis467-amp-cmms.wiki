@@ -11,3 +11,9 @@ December 2016 - Spent 16 hours on Udemy course teaching ASP.NET MVC framework us
 1/16/2017 11:30am - 2pm : worked on project documentation and added folders for each module into controller, module and views to keep things clean.
 
 1/24/2017 8:30am-10am Worked on building data structure for models. Plan to build initial draft of models this week. 
+
+1/26/2017 8:30am-10am Worked with group on feasibility study details
+
+1/26/2017 - 2/2/2017 Approximately 1 hour of time spread out over that time on Slack discussing project.  
+
+1/31/2017 9:50 - 10am update on project
