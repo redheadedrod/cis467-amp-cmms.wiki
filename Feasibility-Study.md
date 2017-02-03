@@ -66,13 +66,16 @@ The structure of contributing to the project’s code repository will be structu
 ## Sprint Planning
 This is an overview of the features that the team expects to implement for each sprint. For a comprehensive list of components to be implemented, please check our Github repository’s task list (ZenHub extension for Chrome is required). https://github.com/redheadedrod/cis467-amp-cmms#boards?repos=78293223
 
-Sprint 1
+* Sprint 1
+
 Our first sprint is likely to have a slow start as the developers learn how to use the solution stack we will be using for the project. However, the team expects to have a basic set of models, views, and controls (from the MVC model) to deliver for the first sprint. 
 
-Sprint 2
+* Sprint 2
+
 During sprint two we plan to finish implementation of the database and have a set of robust screens for the work roles. During this phase we will also implement user authentication and begin working to resolve security issues both in information structure and encrypting communications. 
 
-Sprint 3
+* Sprint 3
+
 The third sprint will have the team shifting focus first to iteration on the UI, focusing on optimizing the user experience. Once this and any tasks left in our backlog have been completed, the team will move forward to extend the project’s functionality to other features covered in Rodney’s project proposal (see link below). 
 
 https://docs.google.com/document/d/1U8UzYCnD03DXrOJgOrkoSX-Lx4NLzbJ5Dq3i0TI818A/edit
