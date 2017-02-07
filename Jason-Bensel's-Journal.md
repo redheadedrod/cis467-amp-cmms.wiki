@@ -23,3 +23,10 @@
 * Edited ZenHub stories
 * Added sprints (1, 2, 3)
 
+###Friday 2/3/17 (2 hours)
+* Fixed existing model classes
+* Wrestled with github(30 mins)
+
+###Tuesday 2/7/17 (1 hour)
+* Added paths to routeconfig file
+
