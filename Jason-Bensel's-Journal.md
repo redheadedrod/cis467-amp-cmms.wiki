@@ -30,3 +30,9 @@
 ###Tuesday 2/7/17 (1 hour)
 * Added paths to routeconfig file
 
+###Thursday 2/9/2017 (3.5 hours)
+* Fixed routeconfig file paths
+* Restructured existing folder structure to work with new routeconfigs
+* Implemented navbar and updated links to each area of webapp
+* Changed Homepage to something really ugly
+* Built a default controller view for Stockroom 
