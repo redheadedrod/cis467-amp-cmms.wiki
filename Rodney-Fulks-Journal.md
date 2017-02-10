@@ -17,3 +17,10 @@ December 2016 - Spent 16 hours on Udemy course teaching ASP.NET MVC framework us
 1/26/2017 - 2/2/2017 Approximately 1 hour of time spread out over that time on Slack discussing project.  
 
 1/31/2017 9:50 - 10am update on project
+
+2/7/2017 8:30 - 10am met with Jason on progress of project
+2/7/2017 11:30am - 3pm worked on project
+
+2/9/2017 8:30 - 10am met with group on progress of project and assigned duties
+2/9/2017 5pm - 10pm continued working on project. Added base controllers and views for those without them and setup initial  models for logbook and maintenance.
+
