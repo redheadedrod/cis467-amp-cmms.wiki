@@ -25,3 +25,7 @@ December 2016 - Spent 16 hours on Udemy course teaching ASP.NET MVC framework us
 2/9/2017 5pm - 10pm continued working on project. Added base controllers and views for those without them and setup initial  models for logbook and maintenance.
 
 2/10/2017 - 6 hours - Initial models setup for Stockroom. Found some issues with some of the other models and fixed them too. Admin initial modules yet to do but those will be to save settings for some of the other models. Ready to build initial Database and enter some default data.
+
+2/17/2017 6 hours - fixed some models to make sure they were compatible with the database and created first database tables. Also did initial page for logbook. 
+
+2/18/2017 3 hours - fixing some issues with repository and making sure everything is working.
