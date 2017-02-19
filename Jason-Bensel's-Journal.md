@@ -36,3 +36,10 @@
 * Implemented navbar and updated links to each area of webapp
 * Changed Homepage to something really ugly
 * Built a default controller view for Stockroom 
+
+###Saturday 2/18/2017 (4 hours)
+* Implemented / Updated Stockroom, Maintenance, Logbook links
+* Added view for displaying current inventory
+* Added view for displaying current work orders
+* Added structure for creation of web form for item ordering
+* Added structure for creation of web form for work order generation
