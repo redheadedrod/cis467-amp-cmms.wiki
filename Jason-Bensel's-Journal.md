@@ -37,7 +37,7 @@
 * Changed Homepage to something really ugly
 * Built a default controller view for Stockroom 
 
-###Saturday 2/18/2017 (6 hours)
+###Saturday 2/18/2017 (8 hours)
 * Implemented / Updated Stockroom, Maintenance, Logbook links
 * Added view for displaying current inventory
 * Added view for displaying current work orders in maintenance
@@ -45,3 +45,6 @@
 * Added structure for creation of web form for item ordering
 * Added structure for creation of web form for work order generation
 * Added new css file to handle all general areas
+
+###Sunday 2/19/2017 (1 hour)
+* Edited and updated sprint 1 documentation
