@@ -1,6 +1,6 @@
 **Team AMP Sprint 1 Report:** Prepared by Rodney Fulk and Jason Bensel
 
-Intended Progress: This sprint’s main goal was to have a fully mapped and built SQL database. In addition, we had decided to ensure that a general web app was up and running with basic navigation to all areas. This included additional navigation to projected functionality in each individual section. Having the data model constructed first allows for seamless development for future sprints.
+**Intended Progress:** This sprint’s main goal was to have a fully mapped and built SQL database. In addition, we had decided to ensure that a general web app was up and running with basic navigation to all areas. This included additional navigation to projected functionality in each individual section. Having the data model constructed first allows for seamless development for future sprints.
 
 **Progress Reflection:** A large portion of this sprint was intended for each developer to become familiar with the .NET stack. With this system being fairly new to two members, there was an expected learning curve with general development and the version control system. While the current state of the web application is does not provide any practical uses, we did manage to accomplish our sprint goals.
 
