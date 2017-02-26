@@ -33,3 +33,5 @@ December 2016 - Spent 16 hours on Udemy course teaching ASP.NET MVC framework us
 2/19/2017 4 hours - finished up some final issues, started sprint report and got all other deliverables for Sprint 1 done.
 
 2/20/2017 1/2 hour - rechecked deliverables and posted sprint report to Wiki.
+
+2/25/2017 14 hours - getting all base databases populated to be able to get webforms going. also had to update some models and tables to impliment properly.
