@@ -35,3 +35,10 @@ December 2016 - Spent 16 hours on Udemy course teaching ASP.NET MVC framework us
 2/20/2017 1/2 hour - rechecked deliverables and posted sprint report to Wiki.
 
 2/25/2017 14 hours - getting all base databases populated to be able to get webforms going. also had to update some models and tables to impliment properly.
+
+3/7/2017 2 hours - working on getting server setup to host application
+3/8/2017 1 hour - email Chris Little of VT SCADA about getting information how to link to their SCADA system. Should work using SOAP or ODBC connection.
+3/9/2017 2 hours - continued work on getting server setup to host application
+3/10/2017 2 hours - finished up initial setup of server to host application
+3/11/2017 18 hours - fighting with learning how to do forms. Ended up figuring out all the database tables had to be changed and had issues so ended up deleting them all and reinstalling with data. 
+3/12/2017 5 hours - Tested all pages and working as should be with new database structure. Cleaned up logbook pages slightly.
