@@ -48,3 +48,34 @@
 
 ###Sunday 2/19/2017 (1 hour)
 * Edited and updated sprint 1 documentation
+
+###Tuesday 2/21/2017 (1 hour)
+* Troubleshot issues with source control
+
+###Thursday 2/27/2017 (2 hours)
+* Troubleshot issues with source control
+* Cloned new version of repository (gave up and got frustrated)
+
+###Thursday 3/9/2017 (4 hours)
+* Added button for quick ordering in Stockroom inventory
+* Configured the routing of button to a new view
+* Edited button style depending on inventory levels
+
+###Friday 3/10/2017 (8 hours)
+* Created web form for quick ordering
+* Configured controller to automatically fill web form with data
+* Began configuring POST data in controller for web form submission and DB entries
+
+###Saturday 3/11/2017 (6 hours)
+* Worked on form submission database entry
+* Troubleshot form submissions for database entries..
+
+###Sunday 3/12/2017 (4 hours)
+* Continued to troubleshoot form submission.
+* Looked into alternative solutions for web form submission issue.
+* Created new view for standard item ordering
+* Began configuring controller for standard form submission
+
+###Monday 3/13/2017 (.5 hours)
+* Updated Journal
+* Updated ZenHub Stories
