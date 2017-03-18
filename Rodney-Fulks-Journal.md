@@ -42,3 +42,7 @@ December 2016 - Spent 16 hours on Udemy course teaching ASP.NET MVC framework us
 3/10/2017 2 hours - finished up initial setup of server to host application
 3/11/2017 18 hours - fighting with learning how to do forms. Ended up figuring out all the database tables had to be changed and had issues so ended up deleting them all and reinstalling with data. 
 3/12/2017 5 hours - Tested all pages and working as should be with new database structure. Cleaned up logbook pages slightly.
+3/14/2017 2 hours - continued work on logbook items and learning how to build web forms
+3/16/2017 3 hours - finished work on logbooks and got them fully working
+3/17/2017 16 hours - Ran into issues with database structure when looking at maintenance items and decided to reevaluate the database. Restructured database simplifying some areas and clarifying others. Being punished for poor upfront planning. 
+3/18/2017 16 hours - Fix logbook items for new structure and work on maintenance items.  
