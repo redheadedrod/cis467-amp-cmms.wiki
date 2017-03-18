@@ -19,9 +19,11 @@ December 2016 - Spent 16 hours on Udemy course teaching ASP.NET MVC framework us
 1/31/2017 9:50 - 10am update on project
 
 2/7/2017 8:30 - 10am met with Jason on progress of project
+
 2/7/2017 11:30am - 3pm worked on project
 
 2/9/2017 8:30 - 10am met with group on progress of project and assigned duties
+
 2/9/2017 5pm - 10pm continued working on project. Added base controllers and views for those without them and setup initial  models for logbook and maintenance.
 
 2/10/2017 - 6 hours - Initial models setup for Stockroom. Found some issues with some of the other models and fixed them too. Admin initial modules yet to do but those will be to save settings for some of the other models. Ready to build initial Database and enter some default data.
@@ -37,12 +39,22 @@ December 2016 - Spent 16 hours on Udemy course teaching ASP.NET MVC framework us
 2/25/2017 14 hours - getting all base databases populated to be able to get webforms going. also had to update some models and tables to impliment properly.
 
 3/7/2017 2 hours - working on getting server setup to host application
+
 3/8/2017 1 hour - email Chris Little of VT SCADA about getting information how to link to their SCADA system. Should work using SOAP or ODBC connection.
+
 3/9/2017 2 hours - continued work on getting server setup to host application
+
 3/10/2017 2 hours - finished up initial setup of server to host application
+
 3/11/2017 18 hours - fighting with learning how to do forms. Ended up figuring out all the database tables had to be changed and had issues so ended up deleting them all and reinstalling with data. 
+
 3/12/2017 5 hours - Tested all pages and working as should be with new database structure. Cleaned up logbook pages slightly.
+
 3/14/2017 2 hours - continued work on logbook items and learning how to build web forms
+
 3/16/2017 3 hours - finished work on logbooks and got them fully working
+
 3/17/2017 16 hours - Ran into issues with database structure when looking at maintenance items and decided to reevaluate the database. Restructured database simplifying some areas and clarifying others. Being punished for poor upfront planning. 
-3/18/2017 16 hours - Fix logbook items for new structure and work on maintenance items.  
+
+3/18/2017 16 hours - Fix logbook items for new structure and work on maintenance items.
+  
