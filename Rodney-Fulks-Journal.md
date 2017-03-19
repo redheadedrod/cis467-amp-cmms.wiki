@@ -58,3 +58,4 @@ December 2016 - Spent 16 hours on Udemy course teaching ASP.NET MVC framework us
 
 3/18/2017 16 hours - Fix logbook items for new structure and work on maintenance items.
   
+3/19/2017 10 hours - continue developing of work order add ons. Work time is in place but not 100% working. Work plans is working and allows to go to request parts. 
