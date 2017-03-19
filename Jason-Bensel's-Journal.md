@@ -80,14 +80,18 @@
 * Updated Journal
 * Updated ZenHub Stories
 
-### Saturday 3/18/2017 (8 hours)
+### Saturday 3/18/2017 (12 hours)
+* Ran into build issues after database restructuring
+* Removed original item ordering ability (no longer functioned with new db)
 * Edited initial inventory table to include highlighted rows for low quantity
 * Added Low Quantity order page specific to each supplier
 * Added Parts request form that provides stock room with approval process
 * Added viewmodels for each specific to previous two views
 
-### Sunday 3/19/2017 (6 hours)
+### Sunday 3/19/2017 (8 hours)
 * Fixed previous merge conflicts
 * Rebuilt project, removed faulty branches and re-merged for a deployable dev branch
+* Continued working on parts request order form
+* Continued working on low quantity order form
 * Created general stock room order form
 
