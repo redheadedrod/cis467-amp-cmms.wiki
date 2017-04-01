@@ -95,3 +95,8 @@
 * Continued working on low quantity order form
 * Created general stock room order form
 
+### Friday 4/1/2017 (5 hours)
+* Fixed all broken links
+* Reformatted home page (added carousel, now it's pretty)
+* Added dropdowns to navbar
+* Changed navigation in each page
