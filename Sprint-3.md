@@ -1,0 +1,12 @@
+# Team AMP Sprint 3 Report: 
+## Prepared by Rodney Fulk and Jason Bensel
+
+**Intended Progress:** With this sprint we wanted to get all of the non-working features working fully. Validation of user input both from the server side and the client side working. We also intended on getting the over all site looking better and more professional. If we had time we had hoped to integrate user authorization and some client side stuff using Ajax and JavaScript. Bug free as much as possible was a goal as well.
+
+**Progress Reflection:** Again three developers would have knocked this one out of the park. We spend a lot of time on this sprint and were able to achieve most of our important goals. All of the unfinished goals from Sprint 2 were reached other than some admin stuff. We were able to start working on the user Authentication for Sprint 3 but was not finished in time. While some of this stuff was more difficult than originally considered nothing was beyond what we were able to do. With more available programming hours much more would have been accomplished.
+
+**Problems Encountered:** This sprint really didn't bring up any new problems. We continue to fight with version control but have reached a place where we can deal with the issues and has not been as big an issue this sprint as has been in last ones. Visual Studio is not very Version Control friendly. If we were to start this project from scratch we would have done some things differently. We learned a lot about how to do such a project in the future.
+
+**Projected Progress:** Over the next two weeks we hope to finish up user authentication and continue to clean up some stuff with the user interface mostly. This will include implementing some Client Side stuff where it makes sense. Also hope to build a messaging system into the program which will present general news or status updates for the individual once they have logged in to allow better work flow.
+
+**Conclusion:** While there have been some setbacks throughout the year and conflicts of time we have come a long way this semester. While a third person would have allowed us to progress beyond where we ended up we were able to accomplish most of what we set out to do. We hopefully will finish strong and have a solid project to show off. It may not be as flashy as some projects but is still quite an accomplishment.
