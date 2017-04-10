@@ -100,3 +100,9 @@
 * Reformatted home page (added carousel, now it's pretty)
 * Added dropdowns to navbar
 * Changed navigation in each page
+
+### Sunday 4/9/2017 (8 hours)
+* Created poster
+* Added order approval process for stockroom requests
+* Moved carousel to "About" page
+* Added a dummy system dashboard
