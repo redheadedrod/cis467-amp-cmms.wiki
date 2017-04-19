@@ -69,5 +69,7 @@ December 2016 - Spent 16 hours on Udemy course teaching ASP.NET MVC framework us
 4/9/2017 12 hours - Included User Authentication but not fully implemented in time for Sprint 3. Preparing documentation and such for Sprint 3. 
 
 4/16/2017 8 hours - worked on user authentication and implemented within the controller and some views.
+
 4/18/2017 8 hours - Tried to get JavaScript working to work on client side stuff but not cooperating. Further work on User Permissions related implementations.
+
 4/19/2017  10 hours - finish up work on project for demos. Some items left undone since project will be redone from scratch using new system. 
