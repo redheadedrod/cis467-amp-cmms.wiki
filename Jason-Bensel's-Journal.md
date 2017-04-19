@@ -106,3 +106,7 @@
 * Added order approval process for stockroom requests
 * Moved carousel to "About" page
 * Added a dummy system dashboard
+
+### Tuesday 4/18/2017 (4 hours)
+* Fixed issues with Data Tables plugin
+* Refactored parts request form to work properly with data tables
