@@ -73,3 +73,5 @@ December 2016 - Spent 16 hours on Udemy course teaching ASP.NET MVC framework us
 4/18/2017 8 hours - Tried to get JavaScript working to work on client side stuff but not cooperating. Further work on User Permissions related implementations.
 
 4/19/2017  10 hours - finish up work on project for demos. Some items left undone since project will be redone from scratch using new system. 
+
+4/21/2017 2 hours - Final Abstract and touched up code for final release
