@@ -75,3 +75,9 @@ December 2016 - Spent 16 hours on Udemy course teaching ASP.NET MVC framework us
 4/19/2017  10 hours - finish up work on project for demos. Some items left undone since project will be redone from scratch using new system. 
 
 4/21/2017 2 hours - Final Abstract and touched up code for final release
+
+4/23/2017 3 hours - Worked on Lightning Talk notes and slides. Also worked on video presentation and some on the Final report.
+
+4/24/2017 3 hours - Finalized work on lightning talk notes and slides, posted video to youtube and (hopefully) finished all other requirements for project. Outstanding is the final report which is being finalized by Jason although I did tweak a little today to complete some ideas.
+
+4/25/2017 3 hours - Final presentation of project. Will assess project after semester and will likely start building new system from scratch using what was learned here. 
