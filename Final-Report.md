@@ -1,18 +1,25 @@
 # Final Report
 
 _A 200-300 word statement highlighting the functionality and major components of your system._
+
 **Abstract:** Outdated, verbose,  and overly complicated systems riddle maintenance shops and stock rooms that require accurate work and parts tracking. Asset Management Program was created to solve inefficiencies in tracking work done, parts used and ordering of replacement parts. This web application encompasses requirements for every aspect of a standard maintenance shop and stockroom while providing this solution packaged in a small, simple,  easy to use web application. 
 
 _A description expanding on what you said in the abstract. Remember that a lot of readers will not continue reading if either your abstract or your introduction do not entice them to spend more time reading the rest of your report._
+
 **Introduction:** Efficient and accurate maintenance work order generation, inventory management, and tracking provide a company a means of reducing cost. It is possible to eliminate overhead of overly complicated maintenance work forms, increase efficiency of a slow and manually handled inventory systems, and properly track of all steps throughout the maintenance process under one central web application. Asset management program aims to solve all of these issues and provide a simple to use, dynamic web application to fit any maintenance shop’s needs. 
 
 _This section will contain the bulk of your report. The body of the report should have subsections detailing each major component of your system. Use drawings and illustrations where appropriate to improve the readability of your report.  You will likely be utilizing some of the material from your feasibility study in this final report, though you may need to revise it to reflect the actual implementation.  Your report body should also discuss non-functional requirements such as performance, security, etc. If a deployment involving actual users was achieved, you will want to include details on that (e.g. analytics gathered, user response). Be sure to highlight your two areas of technical growth._
+
 **Body:** To handle all of the stated functionality, the project is broken into three large areas: Maintenance, Stockroom, and Administration. An additional area called Logbook is meant as a one stop location to summarize the other three areas and other than supporting generic entries really isn’t an area onto itself. Each area handles important workflows specific to a user’s specialty domain. Each of these subsections consistently track providing an accurate summary of every step of the maintenance process. The entire goal of these subsections are meant to provide each individual work group with easy to understand and uncomplicated work form with the intended goal of increasing productivity rates. Each of these subsections have a significant amount of backend logic to handle all of the redundancies that paper forms contain. 
+
 **Maintenance:**This area is meant to serve the general maintenance worker, they are provided a simple form that allows them to create a work order containing the asset that needs repair. In addition to the asset, the form provides supervisor information and comments. This section also includes all work orders and their statuses.
+
 **Stockroom:** This area of the application serves the general inventory (stockroom) worker and maintenance worker. The maintenance worker is only allowed privileges to request parts from the stockroom and to view the current inventory levels. The purpose of the stock room section serves the inventory worker, whose responsibilities include approving parts requests or ordering parts from suppliers. 
+
 **Administration:** This area of the application provides full visibility of all sections of a maintenance shop. Including logbooks, proper tracking of all maintenance work and parts ordering provide a company with an extremely accurate means of tracking costs. 
 
 _Software Engineering Code of Ethics and Professional Practice: Reflect on the 8 principles that you identified in the prospectus. For each such item, state it and then give a brief and clear comment on how your team addressed that item, or how that item influenced the team during the development of the project._
+
 **1.01. Accept full responsibility for their own work.**
 This is crucial to the team’s success. Each developer was responsible for a specific area of the application. The success of the application depended on both developers accepting the responsibility of providing a functioning and bug free work flow. 
 **3.02. Ensure proper and achievable goals and objectives for any project on which they work or propose.**
