@@ -1,6 +1,6 @@
 # Journal (_Jason Bensel_)
 
-### Total hours: 108.5
+### Total hours: 112.5
 
 ### Git boot camp
 ![](https://github.com/redheadedrod/cis467-amp-cmms/blob/master/Project%20Documentation/Screenshots/Jason-GitBootcampLog.PNG?raw=true)
@@ -112,6 +112,9 @@
 ### Tuesday 4/18/2017 (4 hours)
 * Fixed issues with Data Tables plugin
 * Refactored parts request form to work properly with data tables
+
+### Wednesday 4/19/2017 (4 hours)
+* Project poster
 
 ### Saturday 4/22/2017 (30 minutes)
 * Final report
